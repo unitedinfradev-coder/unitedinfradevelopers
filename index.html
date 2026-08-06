@@ -3,12 +3,103 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>United Infra Developers | Construction Company in Coimbatore</title>
-<meta name="description" content="United Infra Developers - 15+ years of trusted construction excellence in Coimbatore, Tamil Nadu. Homes, villas, apartments, commercial buildings, renovation and interior design.">
+<title>Construction Company in Coimbatore | United Infra Developers</title>
+<meta name="description" content="Looking for a trusted construction company in Coimbatore? United Infra Developers brings 15+ years of construction experience across individual homes, villas, apartments, commercial buildings, renovation and design services.">
+<link rel="canonical" href="https://www.unitedinfradevelopers.co.in/">
 
 <!-- Google Fonts (falls back gracefully to system fonts if offline) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Structured data: business information (facts sourced only from this page) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "United Infra Developers",
+  "url": "https://www.unitedinfradevelopers.co.in/",
+  "image": "https://www.unitedinfradevelopers.co.in/images/logo.png",
+  "description": "United Infra Developers is a construction company in Coimbatore, Tamil Nadu, providing individual house construction, villa construction, apartment construction, commercial building construction, renovation, interior design, architectural services, structural design and building plan approval.",
+  "telephone": "+91 99442 86804",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Coimbatore",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "areaServed": "Coimbatore, Tamil Nadu",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+91 99442 86804",
+      "contactType": "customer service"
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": "+91 99944 47730",
+      "contactType": "customer service"
+    }
+  ]
+}
+</script>
+
+<!-- Structured data: FAQ content (mirrors the visible FAQ section exactly) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What construction services does United Infra Developers offer in Coimbatore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "United Infra Developers provides end-to-end construction services including individual houses, villas, apartments, commercial buildings, renovation, interior design, architecture, structural design, and building plan approval."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you undertake individual house construction in Coimbatore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We undertake individual house construction in Coimbatore, providing support from planning and design through construction and final handover, with a strong focus on quality workmanship."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide architectural and structural design services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Our services include architectural planning and structural design to create functional, aesthetically pleasing, and structurally sound buildings based on project requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you assist with building plan approval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. United Infra Developers assists clients with the building plan approval process and the necessary documentation based on the requirements of the project and relevant local authorities."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I get a construction estimate for my project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can contact United Infra Developers and share details such as your location, plot size, built-up area, type of construction, and requirements. Our team can discuss your project and provide an estimate based on its scope and specifications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why choose United Infra Developers for construction in Coimbatore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With 15+ years of construction experience, United Infra Developers focuses on quality workmanship, reliable project execution, and end-to-end construction solutions tailored to each client's requirements."
+      }
+    }
+  ]
+}
+</script>
 
 <style>
   /* =========================================================
@@ -247,7 +338,7 @@
     font-size:14.5px;
     color:var(--navy);
   }
-  .header-phone svg{color:var(--gold-dark);flex-shrink:0;} 
+  .header-phone svg{color:var(--gold-dark);flex-shrink:0;}
 
 
 
@@ -353,6 +444,17 @@
   .hero-content h1 .accent{
     color:var(--gold-light);
     display:block;
+  }
+  .hero-tagline{
+    font-family:var(--font-head);
+    font-size:clamp(18px,2.4vw,24px);
+    font-weight:600;
+    color:rgba(255,255,255,.92);
+    margin-bottom:20px;
+    letter-spacing:-.2px;
+  }
+  .hero-tagline .accent{
+    color:var(--gold-light);
   }
   .hero-content p{
     font-size:17px;
@@ -600,6 +702,87 @@
   }
 
   /* =========================================================
+     FAQ
+  ========================================================= */
+  .faq{background:var(--off-white);}
+  .faq-accordion{
+    max-width:820px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  .faq-item{
+    background:var(--white);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    overflow:hidden;
+    transition:box-shadow .3s ease, border-color .3s ease;
+  }
+  .faq-item:hover{
+    box-shadow:var(--shadow-sm);
+  }
+  .faq-item.active{
+    border-color:var(--gold-light);
+    box-shadow:var(--shadow-md);
+  }
+  .faq-question{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:24px 28px;
+    background:none;
+    border:none;
+    cursor:pointer;
+    text-align:left;
+    font-family:var(--font-head);
+    font-size:16.5px;
+    font-weight:600;
+    color:var(--navy);
+  }
+  .faq-icon{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:var(--off-white);
+    color:var(--gold-dark);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    transition:background .3s ease, color .3s ease;
+  }
+  .faq-icon svg{
+    transition:transform .3s ease;
+  }
+  .faq-item.active .faq-icon{
+    background:var(--gold);
+    color:var(--white);
+  }
+  .faq-item.active .faq-icon svg{
+    transform:rotate(180deg);
+  }
+  .faq-answer-wrap{
+    display:grid;
+    grid-template-rows:0fr;
+    transition:grid-template-rows .35s ease;
+  }
+  .faq-item.active .faq-answer-wrap{
+    grid-template-rows:1fr;
+  }
+  .faq-answer-inner{
+    overflow:hidden;
+  }
+  .faq-answer{
+    padding:0 28px 24px;
+    color:var(--gray);
+    font-size:15px;
+    line-height:1.7;
+  }
+
+  /* =========================================================
      CONTACT
   ========================================================= */
   .contact{background:var(--off-white);}
@@ -811,6 +994,9 @@
     .contact-info{padding:32px;}
     .carousel-slide{width:260px;}
     .footer-inner{flex-direction:column;}
+    .faq-question{padding:18px 20px;font-size:15px;gap:14px;}
+    .faq-answer{padding:0 20px 20px;font-size:14px;}
+    .faq-icon{width:28px;height:28px;}
   }
 </style>
 </head>
@@ -835,6 +1021,7 @@
       <a href="#services">Services</a>
       <a href="#projects">Projects</a>
       <a href="#why-choose-us">Why Choose Us</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
 
@@ -884,7 +1071,8 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
         15+ Years of Construction Excellence
       </span>
-      <h1>Building Quality.<span class="accent">Creating Trust.</span></h1>
+      <h1>Trusted Construction Company in Coimbatore</h1>
+      <p class="hero-tagline">Building Quality. <span class="accent">Creating Trust.</span></p>
       <p>From individual homes to commercial developments, United Infra Developers delivers reliable construction solutions with quality workmanship, professional execution and attention to every detail.</p>
 
       <ul class="hero-highlights">
@@ -894,11 +1082,12 @@
       </ul>
 
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">Contact Us</a>
-       <!-- <a href="tel:+919944286804" class="btn btn-outline">
+       <!-- <a href="#contact" class="btn btn-primary">Contact Us</a>
+        <a href="tel:+919944286804" class="btn btn-outline">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
           Call +91 99442 86804
         </a>-->
+<a href="#contact" class="btn btn-primary">Contact Us</a>
 <div class="hero-phone-buttons">
   <a href="tel:+919944286804" class="btn btn-outline">
     ☎ +91 99442 86804
@@ -908,7 +1097,8 @@
     ☎ +91 99944 47730
   </a>
 </div>
-        
+
+
       </div>
     </div>
   </div>
@@ -931,8 +1121,8 @@
       <div class="about-content">
         <span class="eyebrow">ABOUT US</span>
         <h2 style="font-size:clamp(28px,3.6vw,38px);margin-bottom:22px;">Building Excellence with Trust &amp; Quality</h2>
-        <p>At United Infra Developers, we believe every project is more than just a building — it is a vision brought to life.</p>
-        <p>With over 15 years of experience in the construction industry, we specialize in delivering high-quality residential and commercial projects with precision, transparency and a strong commitment to excellence.</p>
+        <p>United Infra Developers is a trusted construction company in Coimbatore, and for us, every project is more than just a building — it is a vision brought to life.</p>
+        <p>With over 15 years of experience in the construction industry, we specialize in delivering high-quality residential and commercial construction projects with precision, transparency and a strong commitment to excellence.</p>
         <p>From individual homes and villas to apartments, commercial buildings, renovation, interior design and plan approval, we provide complete construction solutions tailored to our clients' requirements.</p>
         <p>Our experienced team focuses on quality workmanship, reliable execution and attention to detail throughout every stage of the project.</p>
         <p>At United Infra Developers, we don't just construct buildings — we build lasting relationships based on trust, quality and customer satisfaction.</p>
@@ -948,7 +1138,7 @@
   <div class="container">
     <div class="services-intro">
       <span class="eyebrow" style="justify-content:center;">OUR SERVICES</span>
-      <h2 style="font-size:clamp(28px,4vw,40px);margin-bottom:16px;">Complete Construction Solutions Tailored to Your Needs</h2>
+      <h2 style="font-size:clamp(28px,4vw,40px);margin-bottom:16px;">Complete Construction Services in Coimbatore</h2>
       <p style="color:var(--gray);font-size:17px;">From planning and design to construction and completion, United Infra Developers provides comprehensive construction solutions focused on quality, functionality and reliable project execution.</p>
     </div>
 
@@ -956,12 +1146,12 @@
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></div>
         <h3>Individual House Construction</h3>
-        <p>We build customized homes with thoughtful planning, quality workmanship and durable construction tailored to your lifestyle and requirements.</p>
+        <p>We provide individual house construction in Coimbatore, combining thoughtful planning, quality workmanship and durable construction tailored to your lifestyle and requirements.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V10l7-6 7 6v11"></path><path d="M9 21v-6h6v6"></path></svg></div>
         <h3>Villa Construction</h3>
-        <p>Premium villa construction combining functional planning, modern design and careful attention to every detail.</p>
+        <p>Premium villa construction in Coimbatore, combining functional planning, modern design and careful attention to every detail.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="1"></rect><line x1="9" y1="7" x2="9" y2="7"></line><line x1="15" y1="7" x2="15" y2="7"></line><line x1="9" y1="12" x2="9" y2="12"></line><line x1="15" y1="12" x2="15" y2="12"></line><line x1="9" y1="17" x2="15" y2="17"></line></svg></div>
@@ -971,32 +1161,32 @@
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V7l6-4 6 4v14"></path><path d="M13 21v-6a2 2 0 0 0-4 0v6"></path><path d="M9 9h.01"></path><path d="M13 9h.01"></path></svg></div>
         <h3>Commercial Buildings</h3>
-        <p>Professional construction solutions for commercial spaces designed around functionality, durability and business requirements.</p>
+        <p>Professional commercial building construction in Coimbatore, designed around functionality, durability and business requirements.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></div>
         <h3>Renovation</h3>
-        <p>Transform existing properties with practical renovation and remodeling solutions that improve functionality, appearance and value.</p>
+        <p>Our renovation services transform existing properties with practical remodeling solutions that improve functionality, appearance and value.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a9 9 0 0 1 9-9 9 9 0 0 1 9 9"></path><path d="M21 9v7a2 2 0 0 1-2 2h-1"></path><path d="M3 9v7a2 2 0 0 0 2 2h1"></path><rect x="3" y="18" width="4" height="3" rx="1"></rect><rect x="17" y="18" width="4" height="3" rx="1"></rect></svg></div>
         <h3>Interior Design</h3>
-        <p>Thoughtfully designed interiors that combine functionality, comfort and aesthetics according to your requirements.</p>
+        <p>Our interior design services combine functionality, comfort and aesthetics, thoughtfully tailored to your requirements.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></div>
         <h3>Architecture</h3>
-        <p>Practical architectural planning that balances design, functionality, space utilization and project requirements.</p>
+        <p>Our architectural services offer practical planning that balances design, functionality, space utilization and project requirements.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line></svg></div>
         <h3>Structural Design</h3>
-        <p>Reliable structural planning focused on safety, stability and the specific requirements of each construction project.</p>
+        <p>Our structural design services focus on safety, stability and the specific requirements of each construction project.</p>
       </div>
       <div class="service-card">
         <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M9 15l2 2 4-4"></path></svg></div>
         <h3>Plan Approval</h3>
-        <p>Assistance with building plans, required documentation and the plan approval process.</p>
+        <p>We assist with building plan approval in Coimbatore, including required documentation and the approval process.</p>
       </div>
     </div>
   </div>
@@ -1009,17 +1199,17 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow" style="justify-content:center;">OUR PROJECTS</span>
-      <h2>Our Projects</h2>
+      <h2>Our Construction Projects in Coimbatore</h2>
     </div>
 
     <div class="carousel-wrap">
       <!-- REPLACE PROJECT IMAGES: images/project-01.jpg through project-06.jpg -->
       <div class="carousel-track" id="carouselTrack">
-        <div class="carousel-slide"><img src="images/project-01.jpg" alt="Construction project 1"></div>
-        <div class="carousel-slide"><img src="images/project-02.jpg" alt="Construction project 2"></div>
-        <div class="carousel-slide"><img src="images/project-03.jpg" alt="Construction project 3"></div>
-        <div class="carousel-slide"><img src="images/project-04.jpg" alt="Construction project 4"></div>
-        <div class="carousel-slide"><img src="images/project-05.jpg" alt="Construction project 5"></div>
+        <div class="carousel-slide"><img src="images/project-01.jpg" alt="United Infra Developers construction project"></div>
+        <div class="carousel-slide"><img src="images/project-02.jpg" alt="United Infra Developers construction site"></div>
+        <div class="carousel-slide"><img src="images/project-03.jpg" alt="United Infra Developers building construction work"></div>
+        <div class="carousel-slide"><img src="images/project-04.jpg" alt="United Infra Developers construction project"></div>
+        <div class="carousel-slide"><img src="images/project-05.jpg" alt="United Infra Developers construction site"></div>
        <!-- <div class="carousel-slide"><img src="images/project-06.jpg" alt="Construction project 6"></div>-->
       </div>
       <div class="carousel-controls">
@@ -1091,6 +1281,92 @@
 </section>
 
 <!-- =========================================================
+     FAQ
+========================================================= -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" style="justify-content:center;">FAQ</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-accordion" id="faqAccordion">
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span>What construction services does United Infra Developers offer in Coimbatore?</span>
+          <span class="faq-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+        </button>
+        <div class="faq-answer-wrap">
+          <div class="faq-answer-inner">
+            <p class="faq-answer">United Infra Developers provides end-to-end construction services including individual houses, villas, apartments, commercial buildings, renovation, interior design, architecture, structural design, and building plan approval.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span>Do you undertake individual house construction in Coimbatore?</span>
+          <span class="faq-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+        </button>
+        <div class="faq-answer-wrap">
+          <div class="faq-answer-inner">
+            <p class="faq-answer">Yes. We undertake individual house construction in Coimbatore, providing support from planning and design through construction and final handover, with a strong focus on quality workmanship.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span>Do you provide architectural and structural design services?</span>
+          <span class="faq-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+        </button>
+        <div class="faq-answer-wrap">
+          <div class="faq-answer-inner">
+            <p class="faq-answer">Yes. Our services include architectural planning and structural design to create functional, aesthetically pleasing, and structurally sound buildings based on project requirements.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span>Do you assist with building plan approval?</span>
+          <span class="faq-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+        </button>
+        <div class="faq-answer-wrap">
+          <div class="faq-answer-inner">
+            <p class="faq-answer">Yes. United Infra Developers assists clients with the building plan approval process and the necessary documentation based on the requirements of the project and relevant local authorities.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span>How can I get a construction estimate for my project?</span>
+          <span class="faq-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+        </button>
+        <div class="faq-answer-wrap">
+          <div class="faq-answer-inner">
+            <p class="faq-answer">You can contact United Infra Developers and share details such as your location, plot size, built-up area, type of construction, and requirements. Our team can discuss your project and provide an estimate based on its scope and specifications.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span>Why choose United Infra Developers for construction in Coimbatore?</span>
+          <span class="faq-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+        </button>
+        <div class="faq-answer-wrap">
+          <div class="faq-answer-inner">
+            <p class="faq-answer">With 15+ years of construction experience, United Infra Developers focuses on quality workmanship, reliable project execution, and end-to-end construction solutions tailored to each client's requirements.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
      CONTACT
 ========================================================= -->
 <section class="contact" id="contact">
@@ -1143,7 +1419,7 @@
     <p>Your enquiry has been received. Our team will contact you shortly.</p>
 </div>
 
-      
+
 
       <div class="contact-info">
         <div class="contact-info-top">
@@ -1198,6 +1474,7 @@
         <a href="#services">Services</a>
         <a href="#projects">Projects</a>
         <a href="#why-choose-us">Why Choose Us</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -1294,6 +1571,17 @@ consultationForm.addEventListener('submit', async function(event) {
 });
 </script>
 
+<script>
+  // ===== FAQ accordion =====
+  document.querySelectorAll('#faqAccordion .faq-item').forEach(function(item){
+    const question = item.querySelector('.faq-question');
+    question.addEventListener('click', function(){
+      const isActive = item.classList.contains('active');
+      item.classList.toggle('active', !isActive);
+      question.setAttribute('aria-expanded', String(!isActive));
+    });
+  });
+</script>
 
 </body>
 </html>
